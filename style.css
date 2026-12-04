@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; padding: 32px 16px; font-family: system-ui, sans-serif; color: #f6efff; background: radial-gradient(ellipse at top, #38204e, #100b1b 65%); }
+main { max-width: 780px; margin: auto; background: #21152f; border: 1px solid #594078; border-radius: 24px; padding: 26px; box-shadow: 0 20px 70px #0006; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+header, footer { grid-column: 1 / -1; }
+header h1 { margin: 4px 0; font-size: clamp(28px, 5vw, 42px); }
+header p { margin: 0; color: #c8b6df; }
+.eyebrow, footer, .type { font-size: 11px; letter-spacing: 2px; font-weight: bold; }
+.pet-image-container { position: relative; isolation: isolate; overflow: hidden; min-height: 330px; background: linear-gradient(#34204e, #160e25); border: 1px solid #634789; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 18px; }
+.moon { position: absolute; z-index: -1; width: 180px; height: 180px; top: 35px; border-radius: 50%; background: #aa75e4; box-shadow: 0 0 65px #b67aff80; opacity: .24; }
+.type { color: #e2c5ff; align-self: flex-start; }
+.pet-image { width: 100%; max-width: 235px; height: 210px; object-fit: contain; animation: float 3s ease-in-out infinite; filter: drop-shadow(0 12px 10px #0007); }
+.dialogue { margin: 0; padding: 12px; width: 100%; min-height: 64px; background: #100b1c; border: 1px solid #8b61bb; border-radius: 10px; font-size: 14px; }
+.dashboard h2 { margin: 0 0 18px; font-size: 30px; }
+.stat { display: flex; justify-content: space-between; gap: 8px; margin: 12px 0 5px; color: #d9c8ec; font-size: 14px; }
+.stat strong { color: white; }
+progress { width: 100%; height: 12px; appearance: none; border: 0; border-radius: 8px; overflow: hidden; background: #39294d; }
+progress::-webkit-progress-bar { background: #39294d; }
+progress::-webkit-progress-value { background: #bd8aff; border-radius: 8px; }
+.energy-bar::-webkit-progress-value { background: #f2a6b8; }
+progress::-moz-progress-bar { background: #bd8aff; }
+.button-container { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 20px; }
+button { font: inherit; font-size: 14px; font-weight: 600; color: #fff; background: #503174; border: 1px solid #7952a3; padding: 12px 6px; border-radius: 9px; cursor: pointer; transition: background .2s, transform .2s; }
+button:hover { background: #7547a5; transform: translateY(-2px); }
+button:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+.haunt-button { background: #7c3fa0; }
+.reset-button { background: transparent; }
+footer { text-align: center; color: #bba6d4; border-top: 1px solid #49345f; padding-top: 16px; }
+/* Action-specific animations override the default floating motion. */
+.pet-image.treat, .pet-image.play { animation: bounce .45s ease-in-out 2; }
+.pet-image.exercise { animation: shake .3s ease-in-out 3; }
+.pet-image.rest { animation: rest 2s ease-in-out infinite; }
+.pet-image.haunt { animation: float 1s ease-in-out infinite; }
+@keyframes float { 50% { transform: translateY(-12px); } }
+@keyframes bounce { 50% { transform: translateY(-22px) scale(1.06); } }
+@keyframes shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@keyframes rest { 50% { transform: scale(.94); } }
+@media (max-width: 620px) { main { grid-template-columns: 1fr; padding: 18px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

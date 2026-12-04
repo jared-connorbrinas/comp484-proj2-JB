@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GigaPet | Gengar Edition</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">GIGAPET / NO. 094</p><h1>Ghost Companion</h1><p>Raise your mischievous little ghost.</p></header>
+    <section class="pet-image-container">
+      <div class="moon"></div><span class="type">GHOST / POISON</span>
+      <img class="pet-image" src="gengar.svg" alt="A smiling purple Gengar illustration">
+      <p class="dialogue" role="status" aria-live="polite">Hehehe... ready to play?</p>
+    </section>
+    <section class="dashboard" aria-label="Pet statistics">
+      <h2 class="name">Gengar</h2>
+      <div class="stat">Weight <strong><span class="weight"></span> lbs</strong></div>
+      <div class="stat">Happiness <strong><span class="happiness"></span> / 100</strong></div>
+      <progress class="happiness-bar" max="100" value="50" aria-label="Happiness"></progress>
+      <div class="stat">Energy <strong><span class="energy"></span> / 100</strong></div>
+      <progress class="energy-bar" max="100" value="100" aria-label="Energy"></progress>
+      <div class="button-container">
+        <button class="treat-button">🍬 Treat</button><button class="play-button">🎮 Play</button>
+        <button class="exercise-button">⚡ Exercise</button><button class="rest-button">🌙 Rest</button>
+        <button class="haunt-button">👻 Haunt</button><button class="reset-button">↻ Reset</button>
+      </div>
+    </section>
+    <footer>TRAINER TERMINAL • GENGAR EDITION</footer>
+    <noscript>Enable JavaScript to play.</noscript>
+  </main>
+</body>
+</html>
