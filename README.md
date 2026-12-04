@@ -2,6 +2,8 @@
 Open index.html in Chrome with an internet connection (jQuery is loaded from a CDN).
 The pet artwork is a local, original SVG fan illustration. Pokémon/Gengar belongs to its respective rights holders.
 
+**Github Page:** https://jared-connorbrinas.github.io/comp484-proj2-JB/
+
 ## Features
 Treat, play, exercise, rest, haunt and reset; numeric bounds; random dialogue arrays; CSS animations; responsive layout; happiness and energy bars.
 
